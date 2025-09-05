@@ -1,0 +1,185 @@
+AchieveX - Detailed Website Structure & Plan
+This document outlines the strategic plan for the AchieveX website, focusing on user experience, brand messaging, and conversion.
+
+1. Overall Strategy & Design Philosophy
+Target Audience: JEE Aspirants (Classes 11, 12, Droppers) and their parents.
+
+Primary Goal: Convert visitors into leads by encouraging them to "Book a Free Session."
+
+Tone & Feel: Professional, motivational, empathetic, and trustworthy. The design should be clean, modern, and uncluttered to reflect clarity and focus.
+
+Color Palette:
+
+Primary: A deep, trustworthy blue or dark slate gray (e.g., #1E3A8A or #1F2937) to evoke seriousness and knowledge.
+
+Accent: A vibrant, energetic color like teal, green, or bright blue (e.g., #14B8A6) for buttons and calls-to-action (CTAs) to draw attention.
+
+Neutral: Light grays and whites for backgrounds and text to ensure readability.
+
+Typography: A clean, sans-serif font like "Inter" or "Poppins" for a modern, accessible feel.
+
+2. Website Section Breakdown
+Section 1: Header & Navigation Bar
+
+Purpose: Provide easy navigation and immediate brand recognition.
+
+Content:
+
+Logo: AchieveX logo on the left.
+
+Navigation Links: Home, Features, About Us, Pricing.
+
+Primary CTA Button: A standout "Book a FREE Session" button on the right.
+
+Behavior: The navigation bar should be "sticky" (remain at the top as the user scrolls).
+
+Section 2: Hero Section
+
+Purpose: Immediately capture the visitor's attention, communicate the core value proposition, and drive them to the primary CTA.
+
+Content:
+
+Main Headline: A powerful, benefit-oriented statement. E.g., "Your Personalized Path to IIT Glory."
+
+Sub-headline: Briefly explain what AchieveX is. E.g., "India's first holistic mentorship platform combining 1:1 guidance from IITians, smart analytics, and mental well-being support."
+
+Visual: An inspiring, high-quality image of a focused student or a subtle, abstract graphic representing growth and achievement.
+
+CTA Button: A large, prominent "Book a FREE Demo Session" button.
+
+Section 3: "Why AchieveX?" / Differentiator Section
+
+Purpose: Quickly build trust and show how AchieveX is different from traditional coaching.
+
+Content: A row of 3-4 cards with icons, highlighting key differentiators.
+
+Card 1: Beyond Academics: Focus on the holistic approach.
+
+Card 2: Mentors from IITs: Emphasize credibility and experience.
+
+Card 3: Data-Driven Plans: Highlight the smart test analysis feature.
+
+Card 4: Well-being Focused: Mention the counseling and mental health support.
+
+Section 4: Features Section
+
+Purpose: Detail the core offerings of the platform in a visually appealing and easy-to-digest format.
+
+Content:
+
+Headline: "Everything You Need to Conquer JEE"
+
+Layout: A grid of feature cards. Each card should have an icon, a feature title, and a short description.
+
+Features to include:
+
+1:1 Mentorship
+
+Daily & Weekly Goal Setting
+
+Personalized Syllabus Roadmaps
+
+Smart Test Analysis
+
+Counselling & Mental Well-being
+
+Performance Tracking Dashboard
+
+Weekly Group Sessions
+
+JoSAA Counselling Support
+
+Section 5: "Meet the Mentors" (About Us Section)
+
+Purpose: Humanize the brand and build a personal connection. Showcase the credibility of the founders.
+
+Content:
+
+Headline: "Guided by Achievers from IIT Kanpur"
+
+Layout: Three profile cards in a row.
+
+Each Card:
+
+A professional, friendly photo of the founder (circular frame).
+
+Name
+
+Title (e.g., "Co-Founder, IIT Kanpur")
+
+A short, inspiring bio (1-2 sentences) about their journey and passion for mentoring.
+
+Section 6: Pricing / Subscription Section
+
+Purpose: Clearly present the two subscription plans and guide users to choose.
+
+Content:
+
+Headline: "Choose Your Path to Success"
+
+Layout: Two distinct pricing cards side-by-side.
+
+Card 1: Aspire Plan (Class 11)
+
+Title: Aspire Plan
+
+Target: For Class 11 Students
+
+Price: ₹999 / 4 Months
+
+Feature List: Key features relevant to 11th graders.
+
+CTA Button: "Get Started"
+
+Card 2: Conquer Plan (Class 12/Dropper)
+
+Title: Conquer Plan
+
+Target: For Class 12 & Droppers
+
+Price: ₹1499 / 4 Months
+
+Feature List: All features.
+
+Badge: Add a "Most Popular" badge to this plan.
+
+CTA Button: "Get Started"
+
+Section 7: "Book a Session" (Final CTA Section)
+
+Purpose: A final, dedicated section to capture leads.
+
+Content:
+
+Headline: "Ready to Unlock Your Potential?"
+
+Sub-headline: "Book a free, no-obligation counselling session with an IITian mentor and get a personalized roadmap for your preparation."
+
+Form: A simple contact form with fields for:
+
+Name
+
+Email Address
+
+Phone Number
+
+Class (Dropdown: 11th, 12th, Dropper)
+
+Submit Button: "Book My Free Session"
+
+Section 8: Footer
+
+Purpose: Provide essential links and contact information.
+
+Content:
+
+Logo and a brief tagline.
+
+Quick Links (Features, About, Pricing).
+
+Contact Info (Email: contact@achievex.com, Phone: +91-XXXXX-XXXXX).
+
+Social Media Icons (LinkedIn, Instagram, etc.).
+
+Copyright notice.
+
